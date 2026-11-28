@@ -1,0 +1,6 @@
+{
+  "name": "Mindora AI",
+  "description": "Think Smarter. Create Better. Work Faster. An advanced AI assistant, writing studio, prompt library, and content workspace powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
